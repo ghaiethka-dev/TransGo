@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "411057913796",
+    "project_id": "trans-go-5c854",
+    "storage_bucket": "trans-go-5c854.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:411057913796:android:e6254fb0fac66ff05e2e91",
+        "android_client_info": {
+          "package_name": "com.example.trans_go"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpR_Fbe7cx2v5R04gH6sVijOy2_T4E1NY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:411057913796:android:ebcf5a882e4ca02e5e2e91",
+        "android_client_info": {
+          "package_name": "com.example.transportation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpR_Fbe7cx2v5R04gH6sVijOy2_T4E1NY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
